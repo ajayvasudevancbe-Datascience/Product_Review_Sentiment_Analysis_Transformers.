@@ -42,7 +42,7 @@ The dataset consists of customer product reviews with corresponding sentiment la
 
 ---
 
-## 📊 Exploratory Data Analysis
+## Exploratory Data Analysis
 
 * Dataset overview
 * Missing value analysis

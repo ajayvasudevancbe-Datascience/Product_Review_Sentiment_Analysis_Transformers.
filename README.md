@@ -76,17 +76,17 @@ The dataset consists of customer product reviews with corresponding sentiment la
 
 Measures the percentage of correctly classified reviews.
 
-[
-Accuracy=\frac{\text{Correct Predictions}}{\text{Total Predictions}}\times100
-]
+$$
+\text{Accuracy}=\frac{\text{Number of Correct Predictions}}{\text{Total Number of Predictions}}\times100
+$$
 
 ### F1-Score
 
 Measures the balance between Precision and Recall.
 
-[
-F1=2\times\frac{Precision\times Recall}{Precision+Recall}
-]
+$$
+\text{F1-Score}=2\times\frac{\text{Precision}\times\text{Recall}}{\text{Precision}+\text{Recall}}
+$$
 
 ---
 

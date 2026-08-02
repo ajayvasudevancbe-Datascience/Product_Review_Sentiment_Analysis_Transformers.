@@ -1,8 +1,8 @@
-###Product Review Sentiment Analysis using Transformers 
+# Product Review Sentiment Analysis using Transformers & Machine Learning
 
 > A sentiment analysis project that classifies customer product reviews into **Positive**, **Neutral**, and **Negative** sentiments using **Sentence Transformers** and Machine Learning classifiers.
 
-> Customer reviews contain valuable insights about customer satisfaction and product quality. Manually analyzing thousands of reviews is time-consuming and inefficient.
+Customer reviews contain valuable insights about customer satisfaction and product quality. Manually analyzing thousands of reviews is time-consuming and inefficient.
 
 Uses **Transformer-based sentence embeddings** along with **Machine Learning models** to automatically classify product reviews into three sentiment categories:
 
